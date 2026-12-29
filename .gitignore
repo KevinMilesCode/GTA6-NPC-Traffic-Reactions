@@ -1,0 +1,14 @@
+*.so
+*.o
+*.a
+*.zip
+*.tar.gz
+*.log
+*.csv
+*.core
+*.tmp
+*.patch
+.env*
+.pengvin/
+build/
+target/
