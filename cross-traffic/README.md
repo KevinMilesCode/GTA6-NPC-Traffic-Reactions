@@ -2,9 +2,11 @@
 
 A driver already halfway through a green light may expect you to stop at your red. A driver who started changing lanes before you came up behind them may keep moving over. Give the same driver more warning and they have more time to react.
 
-**Story mode, free roam** · GTA VI 1.0.2.1 · PengVIn 0.3.3 with ABI 1.10 · Linux x86-64
+**Story mode, free roam** · Build 1.0.2.1 · PengVIn 0.3.3 with ABI 1.10 · Linux x86-64
 
 ## Install and try it
+
+These steps apply once the Linux package is available. The current candidate has completed its planned tests and is awaiting release.
 
 1. Close the game and launcher. Extract the Linux archive into your PengVIn mods directory. The default is `~/.local/share/PengVIn/mods/`. If you changed the directory in PengVIn, use that location.
 2. Check that `cross-traffic/mod.toml` and `cross-traffic/libcross_traffic.so` are side by side. Enable **NPC Traffic Reactions** in **PengVIn Launcher → Mods**. The package starts disabled.

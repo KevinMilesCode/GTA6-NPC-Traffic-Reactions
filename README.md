@@ -1,12 +1,18 @@
 # NPC Traffic Reactions
 
-**For GTA VI story mode on PengVIn** · Linux x86-64 · Game 1.0.2.1 · PengVIn 0.3.3 with ABI 1.10
+**Story mode on PengVIn** · Linux x86-64 · Build 1.0.2.1 · PengVIn 0.3.3 with ABI 1.10
 
 A car is halfway through a green light. You run the red. Does the other driver see you in time, or keep going because they expect you to stop?
 
 NPC Traffic Reactions gives civilian drivers less time to undo a decision when you surprise them. Some keep going. Others still brake, swerve or back out of a merge. The mod leaves their routes and destinations in the game's hands.
 
-> **Release status** — Version 1.2.1 is being tested. There is no public download yet. The [player guide](cross-traffic/README.md) describes the candidate and its settings.
+**Version 1.2.1 has completed its planned tests.** The package and source are still private. The [player guide](cross-traffic/README.md) covers all 23 settings.
+
+## What the road tests showed
+
+In six matched rightward merges, five drivers in the unmodified game were pulling back at 0.8 seconds. With the mod on, all six were still merging. By 1.2 seconds, all five we could still measure were pulling back. A driver in a separate 35 mph crossing test still stopped. A delayed reaction can change the timing without causing a crash.
+
+**Driver mistakes** are a separate choice. They change how a driver behaves before you surprise them, even on a quiet road. Tests in the game showed both ordinary signals and missed signals. Late signals and tighter passing gaps have only been confirmed in simulation. The tests did not isolate a consistent change in highway cruising speed.
 
 ## What changes on the road
 
